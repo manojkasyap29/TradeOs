@@ -1,0 +1,19 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "GlobalTradeOsApplication",
+            "request": "launch",
+            "mainClass": "com.globaltradeos.GlobalTradeOsApplication",
+            "projectName": ""
+        },
+        {
+            "type": "java",
+            "name": "Spring Boot - GlobalTradeOs",
+            "request": "launch",
+            "mainClass": "com.globaltradeos.GlobalTradeOsApplication",
+            "projectName": "globaltradeos-backend"
+        }
+    ]
+}
